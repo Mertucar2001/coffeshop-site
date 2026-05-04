@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>klein7</title>
+    <meta name="description" content="klein7 coffee shop website concept">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar" aria-label="main navigation">
+        <a class="brand" href="#top">klein7</a>
+        <button class="nav-toggle" type="button" aria-label="open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <div class="nav-links">
+          <a href="#about">about</a>
+          <a href="#menu">menu</a>
+          <a href="#gallery">gallery</a>
+          <a href="#reviews">reviews</a>
+          <a href="#contact">contact</a>
+        </div>
+        <div class="language-switch" aria-label="language selector">
+          <button class="lang-btn active" type="button" data-lang="en">en</button>
+          <button class="lang-btn" type="button" data-lang="de">de</button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section">
+        <div class="hero-copy">
+          <p class="eyebrow">specialty coffee in the neighborhood</p>
+          <h1>slow mornings, precise coffee, quiet little rituals</h1>
+          <p class="lead">klein7 serves bright espresso, seasonal filter coffee, and small bakery plates in a calm corner made for conversation.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#menu">view menu</a>
+            <a class="button ghost" href="#contact">plan a visit</a>
+          </div>
+        </div>
+        <figure class="hero-media">
+          <img src="assets/interior.jpg" alt="cozy coffee shop interior with counter and tables">
+        </figure>
+      </section>
+
+      <section class="section about" id="about">
+        <div class="section-label">about</div>
+        <div class="about-grid">
+          <h2>a small coffee shop with a careful point of view</h2>
+          <div class="about-copy">
+            <p>we roast with clarity, brew with patience, and keep the room easy to settle into. the menu changes with the season, but the aim stays simple: balanced cups, honest ingredients, and service that feels warm without getting loud.</p>
+            <div class="stats">
+              <span><strong>7</strong> signature drinks</span>
+              <span><strong>3</strong> daily bakes</span>
+              <span><strong>1</strong> quiet courtyard</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section menu" id="menu">
+        <div class="section-heading">
+          <div class="section-label">menu</div>
+          <h2>coffee items</h2>
+        </div>
+        <div class="menu-grid">
+          <article class="menu-item"><span>espresso</span><p>dense, sweet, and balanced with notes of dark cherry.</p><strong>3.20</strong></article>
+          <article class="menu-item"><span>flat white</span><p>velvet milk, double espresso, soft cocoa finish.</p><strong>4.40</strong></article>
+          <article class="menu-item"><span>filter coffee</span><p>single origin brew with citrus, honey, and tea-like body.</p><strong>4.10</strong></article>
+          <article class="menu-item"><span>iced oat latte</span><p>cold espresso, oat milk, and a clean caramel edge.</p><strong>4.80</strong></article>
+          <article class="menu-item"><span>cardamom bun</span><p>buttery dough, crushed cardamom, pearl sugar.</p><strong>3.90</strong></article>
+          <article class="menu-item"><span>toast with ricotta</span><p>sourdough, whipped ricotta, fig jam, toasted seeds.</p><strong>7.50</strong></article>
+        </div>
+      </section>
+
+      <section class="section gallery" id="gallery">
+        <div class="section-heading">
+          <div class="section-label">gallery</div>
+          <h2>inside klein7</h2>
+        </div>
+        <div class="gallery-grid">
+          <img src="assets/exterior.webp" alt="coffee shop exterior with street seating">
+          <img src="assets/barista.jpg" alt="espresso machine and coffee bar">
+          <img src="assets/table.jpg" alt="iced coffee and pastry on a cafe table">
+        </div>
+      </section>
+
+      <section class="section reviews" id="reviews">
+        <div class="section-heading">
+          <div class="section-label">google reviews</div>
+          <h2>guest reviews soon</h2>
+        </div>
+        <div class="reviews-grid">
+          <div class="review-score">
+            <span>0.0</span>
+            <p>klein7 has not opened yet. after opening, google reviews will appear here.</p>
+          </div>
+          <article class="review-card">
+            <strong>google business profile</strong>
+            <p>once the profile is live, the rating, review count, and selected guest notes can be added here.</p>
+          </article>
+          <article class="review-card">
+            <strong>future experiences</strong>
+            <p>real guest feedback on coffee, service, atmosphere, and the neighborhood feeling will live here.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact">
+        <div class="section-heading">
+          <div class="section-label">contact</div>
+          <h2>visit or write to us</h2>
+        </div>
+        <div class="contact-grid">
+          <form class="contact-form">
+            <label>name<input type="text" name="name" placeholder="your name"></label>
+            <label>email<input type="email" name="email" placeholder="you@example.com"></label>
+            <label>message<textarea name="message" rows="5" placeholder="tell us what you need"></textarea></label>
+            <button class="button primary" type="submit">send message</button>
+            <p class="form-note" aria-live="polite"></p>
+          </form>
+          <aside class="contact-info">
+            <p><strong>address</strong><br>klein7, marktgasse 7, 10115 berlin</p>
+            <p><strong>hours</strong><br>monday to friday, 8:00 to 18:00<br>saturday to sunday, 9:00 to 17:00</p>
+            <p><strong>email</strong><br>hello@klein7.coffee</p>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>klein7</p>
+      <p>specialty coffee, fresh bakes, good tables.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
